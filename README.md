@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة clickhouse_driver للغة APL
 
 موصل ClickHouse. كلمات عربية للغة APL تلف حزمة Python الحقيقية `clickhouse_driver`.
